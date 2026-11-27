@@ -1,0 +1,8 @@
+# Line ceilings for the reference files, read by the bundle validator.
+# One line per file: <file.md> <ceiling> [<reason for the last raise>]
+# released core ceiling: 197 (1.0.0)
+enumeration.md 11
+decoder-errors.md 23
+content-truth-checks.md 12
+post-fix-verification.md 24
+reporting-follow-up.md 11
