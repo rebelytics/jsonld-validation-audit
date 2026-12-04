@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   author: Eoghan Henn and contributors
   source: https://github.com/rebelytics/jsonld-validation-audit
-  version: "1.0.0"
+  version: "1.0.1"
   core_max_lines: "197"
 ---
 
@@ -17,7 +17,7 @@ This skill validates JSON-LD structured data across an entire page-type class an
 
 ## Reference files — load on demand
 
-Each pointer names its trigger. These loads are mandatory steps: when an episode fires, load the file before doing the work — never improvise the episode from this core file. If you notice an episode was handled without its reference loaded, log an observation.
+Each pointer names its trigger. These loads are mandatory steps: when an episode fires, load the file before doing the work — never improvise the episode from this core file. If you notice an episode was handled without its reference loaded, log an observation. Each reference file's line ceiling: `references/ceilings.txt`.
 
 - `references/enumeration.md` — keying page-type membership on a localised estate, and enumerating the templates for a sitewide claim (Phase 2). **Load before filtering a page type out of a sitemap on a site whose URL paths are translated or market-specific, and before verifying any sitewide claim (a parent ticket, an "on every page" rule).**
 - `references/decoder-errors.md` — the decoder-error → source-defect table, translation-pipeline corruption, and the worked example (Phase 5). **Load before interpreting any strict-parse failure, and whenever a parsing block carries a translated `@type` or garbled keys.**
